@@ -12,6 +12,11 @@
     var toggle = document.querySelector(".theme-toggle");
     if (!toggle) return;
 
+    // The markup ships with a light-mode label; correct it for the theme
+    // the page actually loaded in (system preference or saved choice).
+    var loaded = document.documentElement.getAttribute("data-theme");
+    toggle.setAttribute("aria-label", loaded === "dark" ? "Switch to light mode" : "Switch to dark mode");
+
     toggle.addEventListener("click", function () {
       var current = document.documentElement.getAttribute("data-theme");
       var next = current === "dark" ? "light" : "dark";
@@ -68,7 +73,15 @@
       });
     }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
 
+    var fold = window.innerHeight;
     items.forEach(function (el, i) {
+      // Above the fold at load: show at once, so the page is never blank.
+      if (el.getBoundingClientRect().top < fold) {
+        el.style.transition = "none";
+        el.classList.add("visible");
+        requestAnimationFrame(function () { el.style.transition = ""; });
+        return;
+      }
       el.style.transitionDelay = Math.min(i * 60, 300) + "ms";
       io.observe(el);
     });
