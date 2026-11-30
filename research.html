@@ -1,40 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yousuf Siddiqui | Research</title>
+  <meta name="description" content="Research statement — RAMP-dependent G protein and β-arrestin signaling at the calcitonin-like receptor, Rajagopal Lab, Duke University.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2313294b'/><text y='70' x='50' text-anchor='middle' font-size='56' font-family='Helvetica,Arial' fill='%234b9cd3'>Y</text></svg>">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
 
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
   <nav>
-    <a href="index.html">About Me</a>
-    <a href="resume.html">Resume</a>
-    <a href="research.html" class="active">Research</a>
-    <a href="contact.html">Contact</a>
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Yousuf Siddiqui</a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">About</a>
+        <a class="nav-link" href="resume.html">Resume</a>
+        <a class="nav-link active" href="research.html">Research</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
   </nav>
 
-  <main>
+  <main id="main">
 
-    <h1>Research</h1>
-    <p class="subtitle">Rajagopal Lab, Duke University</p>
+    <div class="page-head reveal">
+      <h1>Research</h1>
+      <p class="subtitle">Rajagopal Lab &middot; Duke University Cardiovascular Research Center</p>
+      <div class="intro-meta">
+        <span class="tag">GPCR Signaling Bias</span>
+        <span class="tag">CLR &amp; RAMPs</span>
+        <span class="tag">CTEPH</span>
+      </div>
+    </div>
 
-    <p class="quote">
-      "A deepening understanding of the biology of the 7TM family of receptors … is likely to pay rich dividends at several levels. First it will provide fundamental insights into the structure and function of what is arguably the most pervasive, ubiquitous and versatile type of signalling molecule known. Additionally, such information will probably lead directly to the development of many new, more selective therapeutic agents, further enhancing the role of 7TM receptors in drug development."
+    <p class="quote reveal">
+      &ldquo;A deepening understanding of the biology of the 7TM family of receptors &hellip; is likely to pay rich dividends at several levels. First it will provide fundamental insights into the structure and function of what is arguably the most pervasive, ubiquitous and versatile type of signalling molecule known. Additionally, such information will probably lead directly to the development of many new, more selective therapeutic agents, further enhancing the role of 7TM receptors in drug development.&rdquo;
       <span>&mdash; Robert Lefkowitz</span>
     </p>
 
-    <h2>Research Statement</h2>
-    <p>
-      Chronic thromboembolic pulmonary hypertension (CTEPH) is in part caused by dysregulated vascular signaling focused on the calcitonin-like receptor (CLR), whose pharmacology is altered through its association with differential receptor activity-modifying proteins (RAMP1, RAMP2, or RAMP3); thus, a single receptor behaves in distinct manners dependent on the accessory protein bound to it. Prior work has established that RAMP association determines CLR ligand selectivity and downstream bias, with the CLR-RAMP2 complex forming the canonical adrenomedullin receptor linked to pulmonary vascular protection. As such, RAMP type, rather than the ligand alone, can determine which pathway a given complex favors. Consequently, because this bias has been characterized among G protein pathways and not directly between G protein and β-arrestin signaling, my current and future research aims to determine how a specific RAMP can alter the extent and distribution of G protein versus β-arrestin signaling following adrenomedullin stimulation of CLR. Therefore, characterizing and further clarifying this relationship could help to identify which CLR–RAMP complex to target for biased agonist development, offering a route to pulmonary vasculoprotective therapies for CTEPH patients who remain symptomatic after surgical or anticoagulant management.
-    </p>
+    <section class="reveal">
+      <h2>Research Statement</h2>
+      <p>
+        Chronic thromboembolic pulmonary hypertension (CTEPH) is caused in part by dysregulated vascular signaling mediated through the calcitonin-like receptor (CLR), whose pharmacological properties can be influenced by its association with receptor activity-modifying proteins (RAMPs). Thus, a single receptor may exhibit different behaviors depending on the accessory protein bound to it. Consequently, as Weston et al. (2016) demonstrate, &ldquo;heterodimerization with RAMP1, RAMP2, or RAMP3&rdquo; yields &ldquo;both ligand- and RAMP-dependent signaling bias&rdquo; across the G&alpha;s, G&alpha;i, and G&alpha;q/11 pathways. Thus, the particular RAMP bound to the receptor, rather than the ligand alone, determines which G protein signaling routes are favored within a given complex. More specifically, the CLR&ndash;RAMP2 complex is well established as the canonical adrenomedullin receptor, and Koyama et al. (2013) confirm the &ldquo;vascular AM-RAMP2 system&rdquo; is &ldquo;essential for vascular integrity and organ homeostasis.&rdquo; Yet this bias has been characterized in G protein pathways, neglecting the interactions between G protein and &beta;-arrestin signaling. This omission is the basis of my current and future research: how the identity of the associated RAMP affects the magnitude and balance of these pathways following adrenomedullin stimulation of CLR. Therefore, clarifying this relationship could identify which CLR&ndash;RAMP complex to target for the design of biased agonists, facilitating the development of drugs that protect the pulmonary vasculature in CTEPH patients who continue to suffer symptoms despite surgical or medical management.
+      </p>
+    </section>
+
+    <section class="reveal">
+      <h2>References</h2>
+      <div class="references">
+        <p>
+          Koyama, T., Ochoa-Callejero, L., Sakurai, T., Kamiyoshi, A., Ichikawa-Shindo, Y., Iinuma, N., &hellip; Shindo, T. (2013). Vascular endothelial adrenomedullin-RAMP2 system is essential for vascular integrity and organ homeostasis. <em>Circulation, 127</em>(7), 842&ndash;853.
+        </p>
+        <p>
+          Weston, C., Winfield, I., Harris, M., Hodgson, R., Shah, A., Dowell, S. J., &hellip; Ladds, G. (2016). Receptor activity-modifying protein-directed G protein signaling specificity for the calcitonin gene-related peptide family of receptors. <em>Journal of Biological Chemistry, 291</em>(42), 21925&ndash;21944.
+        </p>
+      </div>
+    </section>
 
   </main>
 
   <footer>
-    &copy; 2026 Yousuf Siddiqui
+    &copy; <span data-year>2026</span> Yousuf Siddiqui
   </footer>
 
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
 </body>
 </html>
